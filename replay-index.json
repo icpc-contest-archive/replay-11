@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:45:44+00:00",
+ "generated": "2026-12-30T07:31:39+00:00",
  "shard": 11,
  "shards": {
   "1": "replay",
@@ -480,6 +480,16 @@
    "url": "https://icpc.global/regionals/finder/AWCChampionshipContest-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "d477efa46f249fec09f0fa816a06ec580da32929e026a82b3e936a12aefd563b"
+  },
+  {
+   "contest": "azerbaijan-qualification-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/azerbaijan-qualification/azerbaijan-qualification-2025/scoreboard/20261230-live-eab86638/azq-2025.html",
+   "url": "https://nerc.itmo.ru/archive/2025/azerbaijan/azq-2025.html",
+   "fetched": "2026-12-30T00:53:01+00:00",
+   "sha256_source": "d5292f4e51a91733565ea360026ba3f7b01cbddd72286012999c3d87f5e30c5c"
   },
   {
    "contest": "azerbaijan-qualification-2025",
@@ -4632,6 +4642,26 @@
   },
   {
    "contest": "north-russia-qualification-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/north-russia-qualification/north-russia-qualification-2025/scoreboard/20251108-wayback-8cc14c7a/nwq-2025.html",
+   "url": "https://nerc.itmo.ru/archive/2025/northern/nwq-2025.html",
+   "fetched": "2026-12-30T00:59:34+00:00",
+   "sha256_source": "bc6a90163bf198fcab97db7e6797155758905e0fa02db6258ac7d0f3fa480607"
+  },
+  {
+   "contest": "north-russia-qualification-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/north-russia-qualification/north-russia-qualification-2025/scoreboard/20261230-live-37a19b49/nwq-2025.html",
+   "url": "https://nerc.itmo.ru/archive/2025/northern/nwq-2025.html",
+   "fetched": "2026-12-30T00:58:13+00:00",
+   "sha256_source": "bc6a90163bf198fcab97db7e6797155758905e0fa02db6258ac7d0f3fa480607"
+  },
+  {
+   "contest": "north-russia-qualification-2025",
    "artifact": "standings",
    "shard": 11,
    "repo": "replay-11",
@@ -6460,6 +6490,16 @@
    "url": "https://icpc.com.ar/resultados-tap-2025/",
    "fetched": "2026-10-21T04:08:13+00:00",
    "sha256_source": "de4761dc812c279614300ef18eedeefa16439f159b50cb95d4374e5339a63a96"
+  },
+  {
+   "contest": "tap-2026",
+   "artifact": "report",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/tap/tap-2026/report/20261230-live-599f5006/page.html",
+   "url": "https://codeforces.com/blog/entry/156374",
+   "fetched": "2026-12-30T00:59:34+00:00",
+   "sha256_source": "9b858cd402cc14a34da49e90a3b47374af3da08f5af2950b6b160ef9c9969600"
   },
   {
    "contest": "tap-2026",
