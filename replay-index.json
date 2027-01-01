@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:27:55+00:00",
+ "generated": "2027-01-01T04:10:56+00:00",
  "shard": 11,
  "shards": {
   "1": "replay",
@@ -2793,6 +2793,16 @@
    "sha256_source": "4181a8e7be431cb7c5735571c74ebda3ce7ce67a1277e2f3deecaf44ae4b214b"
   },
   {
+   "contest": "gran-premio-mexico-repechaje-2026",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/gran-premio-mexico-repechaje/gran-premio-mexico-repechaje-2026/scoreboard/20270101-live-6454c288/page.html",
+   "url": "https://codeforces.com/gym/106710/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "e7cf2c7c968b75077c7b5557c0e56325d34118e3dfbda2fe89260bf4e4aab3b0"
+  },
+  {
    "contest": "gran-premio-mexico-round-1-2025",
    "artifact": "problemset",
    "shard": 11,
@@ -2801,6 +2811,16 @@
    "url": "https://codeforces.com/gym/105873",
    "fetched": "2026-12-14T17:29:52+00:00",
    "sha256_source": "c3cba223441c40f1164e52cece29304d39720c87cee766a27194c8c66d62e667"
+  },
+  {
+   "contest": "gran-premio-mexico-round-1-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/gran-premio-mexico-round-1/gran-premio-mexico-round-1-2025/scoreboard/20270101-live-92338e97/page.html",
+   "url": "https://codeforces.com/gym/105873/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "acfe4ca229dba918341906bb8c45037d2ac34a402d8284902c128cbdf6f46800"
   },
   {
    "contest": "gran-premio-mexico-round-1-2026",
@@ -2833,6 +2853,16 @@
    "sha256_source": "5c504363e85544d4dc3452610c978c400549368d9d532552d4390728b88887ec"
   },
   {
+   "contest": "gran-premio-mexico-round-2-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/gran-premio-mexico-round-2/gran-premio-mexico-round-2-2025/scoreboard/20270101-live-a61a245e/page.html",
+   "url": "https://codeforces.com/gym/105979/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "a6aeb201981da2fe843724cdf1921f704deae4b8a61d6e960fbd24a34e910975"
+  },
+  {
    "contest": "gran-premio-mexico-round-2-2026",
    "artifact": "problemset",
    "shard": 11,
@@ -2851,6 +2881,16 @@
    "url": "https://codeforces.com/gym/106063",
    "fetched": "2026-12-14T17:29:52+00:00",
    "sha256_source": "0e9f90eb3959c6dce963fb0b6ddf9c5168adbe593c88df51434206396641d51c"
+  },
+  {
+   "contest": "gran-premio-mexico-round-3-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/gran-premio-mexico-round-3/gran-premio-mexico-round-3-2025/scoreboard/20270101-live-a48011ba/page.html",
+   "url": "https://codeforces.com/gym/106063/standings",
+   "fetched": "2027-01-01T03:50:03+00:00",
+   "sha256_source": "33a04de82f26bc33f28184d3bfc30ba602fb63a3a4bbec282076697f3917a425"
   },
   {
    "contest": "gran-premio-mexico-2025",
@@ -6290,6 +6330,27 @@
    "url": "https://ncpc.ntnu.edu.tw/file/114/114%E5%B9%B4%E5%BA%A6NCPC%E7%8D%8E%E5%8B%B5%E5%90%8D%E5%96%AE(%E5%AE%9A).pdf",
    "fetched": "2026-11-25T04:39:11+00:00",
    "sha256_source": "d30706990a7085e1b3218e558934c044573f8007fc46704e07200c0b78f88dce"
+  },
+  {
+   "contest": "taiwan-ncpc-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2025/scoreboard/20251028-wayback-6c2e1553/ScoreboardNCPC2025_FINAL-DOMjudge.pdf",
+   "url": "https://ncpc.nsysu.edu.tw/static/file/62/1062/img/ScoreboardNCPC2025_FINAL-DOMjudge.pdf",
+   "fetched": "2027-01-01T03:48:30+00:00",
+   "sha256_source": "8893a5c74dbd3d05784078ea754f4b5905e5539be11758e1deedec036e85d036"
+  },
+  {
+   "contest": "taiwan-ncpc-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/taiwan-ncpc/taiwan-ncpc-2025/scoreboard/20270101-live-007523e7/ScoreboardNCPC2025_FINAL-DOMjudge.pdf",
+   "url": "https://ncpc.nsysu.edu.tw/static/file/62/1062/img/ScoreboardNCPC2025_FINAL-DOMjudge.pdf",
+   "fetched": "2027-01-01T03:48:04+00:00",
+   "sha256_source": "8893a5c74dbd3d05784078ea754f4b5905e5539be11758e1deedec036e85d036",
+   "at": "a/taiwan-ncpc/taiwan-ncpc-2025/scoreboard/20251028-wayback-6c2e1553/ScoreboardNCPC2025_FINAL-DOMjudge.pdf"
   },
   {
    "contest": "taiwan-ncpc-2026",
