@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:31:39+00:00",
+ "generated": "2027-01-01T02:27:55+00:00",
  "shard": 11,
  "shards": {
   "1": "replay",
@@ -2333,6 +2333,26 @@
   },
   {
    "contest": "far-east-russia-qualification-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2025/scoreboard/20251204-wayback-8922a53f/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=6447528;clist=6447528;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:22:05+00:00",
+   "sha256_source": "6fc7c2be65922bd2183d879494cce614195df60e01656861138885cd4e743bd7"
+  },
+  {
+   "contest": "far-east-russia-qualification-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2025/scoreboard/20270101-live-7e961ab6/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=6447528;clist=6447528;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:21:47+00:00",
+   "sha256_source": "33118ef9446f9aaa76689ba061d10e3d16aac79f6b33983a259fd4ae091190c0"
+  },
+  {
+   "contest": "far-east-russia-qualification-2025",
    "artifact": "standings",
    "shard": 11,
    "repo": "replay-11",
@@ -2340,6 +2360,16 @@
    "url": "https://icpc.global/regionals/finder/FEQ-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "261dcfaf931c7b223e8e461967ce311ced799a5111c43cbeda0ef99830c98223"
+  },
+  {
+   "contest": "far-east-russia-qualification-2026",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/far-east-russia-qualification/far-east-russia-qualification-2026/scoreboard/20270101-live-7018b2fc/page.html",
+   "url": "https://imcs.dvfu.ru/cats/rank_table_content?cache=1;cid=6801982;clist=6801982;hide_ooc=1;hide_virtual=1;sid=",
+   "fetched": "2027-01-01T02:21:50+00:00",
+   "sha256_source": "4c97acb1c8b063fa886dc824ca404da2be84bb92dfb41b63ecf01cb5dee02e67"
   },
   {
    "contest": "far-east-russia-2025",
@@ -7673,6 +7703,16 @@
   },
   {
    "contest": "west-neerc-qualification-2025",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/west-neerc-qualification/west-neerc-qualification-2025/scoreboard/20251107-wayback-93155bc3/page.html",
+   "url": "https://acm.bsu.by/contests/271/standings/",
+   "fetched": "2027-01-01T02:23:01+00:00",
+   "sha256_source": "22631cb126ffe6939551e4c2c223ed7d37af4f7549600f60d0e04eca2c3330ea"
+  },
+  {
+   "contest": "west-neerc-qualification-2025",
    "artifact": "standings",
    "shard": 11,
    "repo": "replay-11",
@@ -7680,6 +7720,16 @@
    "url": "https://icpc.global/regionals/finder/BelarusQ-2026/standings",
    "fetched": "2026-04-26",
    "sha256_source": "2fb2e24fecf19dd737b064fc3c016d3c65a0e41f902aedd828a8c3e3e5630acc"
+  },
+  {
+   "contest": "west-neerc-qualification-2026",
+   "artifact": "scoreboard",
+   "shard": 11,
+   "repo": "replay-11",
+   "path": "a/west-neerc-qualification/west-neerc-qualification-2026/scoreboard/20261013-wayback-76eda772/page.html",
+   "url": "https://acm.bsu.by/contests/288/standings/",
+   "fetched": "2027-01-01T02:23:05+00:00",
+   "sha256_source": "8cd80985b4cada3edf65290f9ffbe10a2f1c0ce83c14283da3fede162c7ffbab"
   },
   {
    "contest": "west-neerc-2025",
